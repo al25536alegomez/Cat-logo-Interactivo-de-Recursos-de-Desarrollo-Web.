@@ -1,76 +1,56 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="es">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.4">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Interactivo de Recursos Web</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="es"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Catálogo Interactivo de Recursos Web&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="stylesheet" href="styles.css"&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;header class="header"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Catálogo de Recursos Frontend&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Filtra, ordena y guarda tus herramientas favoritas.&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;main class="container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Panel de controles --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="controls" aria-label="Filtros y ordenamiento"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="control-group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;label for="search-input"&gt;Buscar por título o etiqueta:&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="search" id="search-input" placeholder="Ej. CSS, Flexbox, API..." autocomplete="off"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="control-group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;label for="category-select"&gt;Categoría:&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;select id="category-select"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="todas"&gt;Todas las categorías&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="HTML/CSS"&gt;HTML / CSS&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="JavaScript"&gt;JavaScript&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="Accesibilidad"&gt;Accesibilidad&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/select&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="control-group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;label for="sort-select"&gt;Ordenar por:&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;select id="sort-select"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="relevancia"&gt;Por defecto&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="tiempo-asc"&gt;Menor tiempo de lectura&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="tiempo-desc"&gt;Mayor tiempo de lectura&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/select&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;button type="button" id="reset-btn" class="btn-secondary"&gt;Limpiar filtros&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Barra de estado / resultados --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="status-bar" class="status-bar" role="status" aria-live="polite"&gt;&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Contenedor donde JS renderizará las tarjetas --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="catalog-grid" class="catalog-grid" aria-label="Lista de recursos"&gt;&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Estado vacío / error --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="empty-state" class="empty-state" hidden&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;p id="empty-message"&gt;No se encontraron recursos que coincidan con tu búsqueda.&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;button type="button" id="empty-reset-btn" class="btn-primary"&gt;Ver todos los recursos&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="app.js"&gt;&lt;/script&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+  <header class="header">
+    <h1>Catálogo de Recursos Frontend</h1>
+    <p>Filtra, ordena y guarda tus herramientas favoritas.</p>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Filtros y ordenamiento">
+      <div class="control-group">
+        <label for="search-input">Buscar por título o etiqueta:</label>
+        <input type="search" id="search-input" placeholder="Ej. CSS, Flexbox, API..." autocomplete="off">
+      </div>
+
+      <div class="control-group">
+        <label for="category-select">Categoría:</label>
+        <select id="category-select">
+          <option value="todas">Todas las categorías</option>
+          <option value="HTML/CSS">HTML / CSS</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="Accesibilidad">Accesibilidad</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="sort-select">Ordenar por:</label>
+        <select id="sort-select">
+          <option value="relevancia">Por defecto</option>
+          <option value="tiempo-asc">Menor tiempo de lectura</option>
+          <option value="tiempo-desc">Mayor tiempo de lectura</option>
+        </select>
+      </div>
+
+      <button type="button" id="reset-btn" class="btn-secondary">Limpiar filtros</button>
+    </section>
+
+    <div id="status-bar" class="status-bar" role="status" aria-live="polite"></div>
+
+    <section id="catalog-grid" class="catalog-grid" aria-label="Lista de recursos"></section>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p id="empty-message">No se encontraron recursos que coincidan con tu búsqueda.</p>
+      <button type="button" id="empty-reset-btn" class="btn-primary">Ver todos los recursos</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
 </body>
 </html>
