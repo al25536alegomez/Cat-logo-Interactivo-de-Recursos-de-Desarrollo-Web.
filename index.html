@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Interactivo de Recursos Web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Catálogo de Recursos Frontend</h1>
+    <p>Filtra, ordena y guarda tus herramientas favoritas.</p>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Filtros y ordenamiento">
+      <div class="control-group">
+        <label for="search-input">Buscar por título o etiqueta:</label>
+        <input type="search" id="search-input" placeholder="Ej. CSS, Flexbox, API..." autocomplete="off">
+      </div>
+
+      <div class="control-group">
+        <label for="category-select">Categoría:</label>
+        <select id="category-select">
+          <option value="todas">Todas las categorías</option>
+          <option value="HTML/CSS">HTML / CSS</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="Accesibilidad">Accesibilidad</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="sort-select">Ordenar por:</label>
+        <select id="sort-select">
+          <option value="relevancia">Por defecto</option>
+          <option value="tiempo-asc">Menor tiempo de lectura</option>
+          <option value="tiempo-desc">Mayor tiempo de lectura</option>
+        </select>
+      </div>
+
+      <button type="button" id="reset-btn" class="btn-secondary">Limpiar filtros</button>
+    </section>
+
+    <div id="status-bar" class="status-bar" role="status" aria-live="polite"></div>
+
+    <section id="catalog-grid" class="catalog-grid" aria-label="Lista de recursos"></section>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p id="empty-message">No se encontraron recursos que coincidan con tu búsqueda.</p>
+      <button type="button" id="empty-reset-btn" class="btn-primary">Ver todos los recursos</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
